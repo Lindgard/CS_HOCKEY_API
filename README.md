@@ -5,7 +5,7 @@ NHL.
 
 ## TODO
 
-- [ ] setup Nix flake
+- [x] setup Nix flake
 - [ ] Begin setting up some endpoints
 
 ## Techstack
